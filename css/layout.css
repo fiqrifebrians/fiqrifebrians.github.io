@@ -10,12 +10,12 @@
     transform: translateX(-50%);
     width: min(92vw, var(--panel-max-width));
     height: var(--navbar-height);
-    background: rgba(255, 255, 255, 0.94);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
-    box-shadow: var(--shadow-subtle);
+    background: var(--glass-bg-strong);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-hairline);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--glass-specular), var(--glass-shadow);
     z-index: var(--z-navbar);
     padding: 0 24px;
     display: flex;
@@ -142,11 +142,15 @@
     overflow-x: hidden;
     -webkit-overflow-scrolling: touch;
     overscroll-behavior-y: contain;
-    background-color: var(--color-bg-primary);
+    background: radial-gradient(circle at 86% 14%, rgba(200, 16, 46, 0.045), transparent 42%),
+                radial-gradient(circle at 12% 88%, rgba(17, 24, 39, 0.03), transparent 46%),
+                var(--color-bg-primary);
 }
 
 .panel--tinted {
-    background-color: var(--color-bg-surface);
+    background: radial-gradient(circle at 16% 18%, rgba(200, 16, 46, 0.05), transparent 44%),
+                radial-gradient(circle at 88% 82%, rgba(17, 24, 39, 0.035), transparent 48%),
+                var(--color-bg-surface);
 }
 
 .panel-inner {
@@ -260,10 +264,12 @@
     width: 44px;
     height: 44px;
     border-radius: var(--radius-md);
-    background: #FFFFFF;
-    border: 1.5px solid var(--color-border-strong);
+    background: var(--glass-bg-strong);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-hairline);
     color: var(--color-text-primary);
-    box-shadow: 0 6px 18px rgba(17, 24, 39, 0.1);
+    box-shadow: var(--glass-specular), 0 8px 22px rgba(17, 24, 39, 0.1);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -297,13 +303,13 @@
     display: flex;
     align-items: center;
     gap: 14px;
-    background: rgba(255, 255, 255, 0.95);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
-    padding: 6px 14px;
-    box-shadow: var(--shadow-subtle);
+    background: var(--glass-bg-strong);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-hairline);
+    border-radius: var(--radius-lg);
+    padding: 7px 16px;
+    box-shadow: var(--glass-specular), var(--glass-shadow);
 }
 
 .indicator-arrow {

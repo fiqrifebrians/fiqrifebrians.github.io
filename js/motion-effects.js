@@ -122,6 +122,20 @@ window.PortfolioApp.MotionEffects = (function () {
         );
     }
 
+    function bindSpecularSheen() {
+        if (prefersReducedMotion || !hasFinePointer) return;
+
+        document.querySelectorAll('.card').forEach((card) => {
+            card.addEventListener('pointermove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mx', `${x}px`);
+                card.style.setProperty('--my', `${y}px`);
+            }, { passive: true });
+        });
+    }
+
     function init() {
         if (!getAnimate() || prefersReducedMotion || !hasFinePointer) return;
 
@@ -172,6 +186,7 @@ window.PortfolioApp.MotionEffects = (function () {
         });
 
         bindThumbHover();
+        bindSpecularSheen();
     }
 
     return {
