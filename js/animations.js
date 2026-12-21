@@ -94,7 +94,7 @@ window.PortfolioApp.Animations = (function () {
         }
         if (id === 'about') {
             return Array.from(
-                panelEl.querySelectorAll('.section-eyebrow, .about-narrative-card, .skyline-card, .target-roles-head, .focus-card')
+                panelEl.querySelectorAll('.section-eyebrow, .target-roles-head, .focus-card, .about-narrative-card, .skyline-card')
             );
         }
         if (id === 'experience') {

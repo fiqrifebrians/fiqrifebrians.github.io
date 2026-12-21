@@ -192,7 +192,7 @@
     grid-template-columns: 1.25fr 0.95fr;
     gap: 20px;
     align-items: stretch;
-    margin-bottom: 16px;
+    margin-bottom: 0;
 }
 
 .focus-grid {
