@@ -37,7 +37,7 @@ window.PortfolioApp.SmoothScroll = (function () {
                     // Never hijack scroll inside map iframe, mobile project slider, or open modal
                     if (node.closest('.skyline-canvas-wrap')) return true;
                     if (node.closest('#projects .projects-grid') && window.innerWidth <= 960) return true;
-                    if (node.closest('#projectModal')) return true;
+                    if (node.closest('#projectModal') || node.closest('#lightboxModal')) return true;
                     return false;
                 }
             });

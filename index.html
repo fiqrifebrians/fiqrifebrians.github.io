@@ -35,20 +35,18 @@
                 <li><a href="#hero" class="nav-link active" data-panel="hero">Home</a></li>
                 <li><a href="#about" class="nav-link" data-panel="about">About</a></li>
                 <li><a href="#experience" class="nav-link" data-panel="experience">Experience</a></li>
+                <li><a href="#achievements" class="nav-link" data-panel="achievements">Achievements</a></li>
                 <li><a href="#skills" class="nav-link" data-panel="skills">Skills</a></li>
                 <li><a href="#projects" class="nav-link" data-panel="projects">Projects</a></li>
                 <li><a href="#contact" class="nav-link" data-panel="contact">Contact</a></li>
             </ul>
         </nav>
 
-        <div class="nav-actions">
-            <a href="#contact" class="nav-cta" data-panel="contact">Contact</a>
-            <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle Menu" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle Menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
     </header>
 
     <!-- Horizontal Viewport Container (Desktop & Mobile) -->
@@ -68,7 +66,7 @@
                         </h1>
 
                         <p class="hero-role reveal-item">
-                            Software Engineer &amp; Aspiring Tech Entrepreneur
+                            Software Engineer &amp; Tech Entrepreneur
                         </p>
 
                         <p class="hero-desc reveal-item">
@@ -108,7 +106,7 @@
         </section>
 
         <!-- ==================================================
-             PANEL 2: ABOUT, LEEDS MAP & 3 CORE FOCUSES
+             PANEL 2: ABOUT, LEEDS MAP & 3 TARGET ROLES
              ================================================== -->
         <section class="panel panel--tinted" id="about" aria-label="About">
             <div class="panel-inner">
@@ -174,31 +172,29 @@
                     </div>
                 </div>
 
-                <!-- 3 Core Focuses -->
-                <div class="focus-grid reveal-item">
-                    <article class="card focus-card">
-                        <div class="focus-card-head">
-                            <h3>Web Development</h3>
-                            <span class="focus-index">01</span>
+                <!-- Target Roles -->
+                <div class="target-roles-section">
+                    <div class="target-roles-head reveal-item">
+                        <div class="column-label">
+                            <span class="column-label-bar"></span>
+                            <span>Target Roles</span>
                         </div>
-                        <p>Computer Science graduate with hands-on Full-Stack Developer experience building clean, functional web apps.</p>
-                    </article>
+                        <p class="target-roles-sub">Roles I am actively pursuing across technology and business.</p>
+                    </div>
 
-                    <article class="card focus-card">
-                        <div class="focus-card-head">
-                            <h3>Database Management</h3>
-                            <span class="focus-index">02</span>
-                        </div>
-                        <p>Structuring relational schemas, optimizing query performance, and keeping operational data dependable.</p>
-                    </article>
+                    <div class="focus-grid">
+                        <article class="card focus-card reveal-item">
+                            <h3>Software Engineer</h3>
+                        </article>
 
-                    <article class="card focus-card">
-                        <div class="focus-card-head">
-                            <h3>Business Development</h3>
-                            <span class="focus-index">03</span>
-                        </div>
-                        <p>Currently pursuing a master's degree in entrepreneurship and business management and expected to complete in March 2027.</p>
-                    </article>
+                        <article class="card focus-card reveal-item">
+                            <h3>Data Scientist</h3>
+                        </article>
+
+                        <article class="card focus-card reveal-item">
+                            <h3>Business Analyst</h3>
+                        </article>
+                    </div>
                 </div>
             </div>
         </section>
@@ -323,9 +319,129 @@
         </section>
 
         <!-- ==================================================
-             PANEL 4: SKILLS (15 ITEMS) & LANGUAGES (2 ITEMS)
+             PANEL 4: ACHIEVEMENTS (STRICTLY BETWEEN EXPERIENCE & SKILLS)
              ================================================== -->
-        <section class="panel panel--tinted" id="skills" aria-label="Skills and Languages">
+        <section class="panel panel--tinted" id="achievements" aria-label="Achievements">
+            <div class="panel-inner">
+                <div class="section-head reveal-item">
+                    <div class="section-head-row">
+                        <div>
+                            <div class="section-eyebrow">Recognition</div>
+                            <h2 class="section-title">Achievements</h2>
+                        </div>
+                        <div class="mobile-header-nav" aria-label="Panel Navigation">
+                            <button type="button" class="mobile-nav-btn" data-nav="prev" aria-label="Previous Section">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M19 12H5"></path>
+                                    <path d="m12 19-7-7 7-7"></path>
+                                </svg>
+                            </button>
+                            <button type="button" class="mobile-nav-btn" data-nav="next" aria-label="Next Section">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M5 12h14"></path>
+                                    <path d="m12 5 7 7-7 7"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scalable Achievements Container (Hydrated & Managed by js/achievements.js with Static Fallback) -->
+                <div class="achievements-stack" id="achievementsList">
+                    <article class="card achievement-card reveal-item" data-achievement-id="lbs-2026-enterprise-showcase">
+                        <div class="achievement-featured-col">
+                            <button type="button" class="achievement-featured-trigger" data-lightbox-achievement="lbs-2026-enterprise-showcase" data-lightbox-index="0" aria-label="Expand featured photo: Leeds Business School 2026 Enterprise Showcase Winner">
+                                <img src="assets/images/achievements/lbs-2026-showcase-winner-certificate.jpg" alt="Leeds Business School 2026 Enterprise Futures Showcase Winner Certificate awarded to Muhammad Fiqri Febriansyah">
+                                <span class="achievement-featured-badge">Winner Certificate</span>
+                                <span class="achievement-zoom-pill">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <polyline points="15 3 21 3 21 9"></polyline>
+                                        <polyline points="9 21 3 21 3 15"></polyline>
+                                        <line x1="21" y1="3" x2="14" y2="10"></line>
+                                        <line x1="3" y1="21" x2="10" y2="14"></line>
+                                    </svg>
+                                    <span>Expand</span>
+                                </span>
+                            </button>
+                        </div>
+
+                        <div class="achievement-content-col">
+                            <div class="achievement-header-block">
+                                <div class="achievement-meta">
+                                    <span class="achievement-year">2026</span>
+                                    <span class="achievement-meta-sep" aria-hidden="true"></span>
+                                    <span class="achievement-org">Leeds Beckett University</span>
+                                </div>
+                                <h3 class="achievement-title">Leeds Business School 2026 Enterprise Showcase Winner</h3>
+                                <p class="achievement-desc">
+                                    Annual competition hosted by Leeds Business School recognising students with the best business idea, planning, research, practical implementation, and pitch presentation.
+                                </p>
+                            </div>
+
+                            <div class="achievement-gallery-section">
+                                <div class="achievement-gallery-header">
+                                    <div class="achievement-gallery-label">
+                                        <span class="column-label-bar"></span>
+                                        <span>Event Moments</span>
+                                        <span class="achievement-gallery-count">3 Photos</span>
+                                    </div>
+                                    <span class="achievement-gallery-hint">Click any photo to view full size</span>
+                                </div>
+
+                                <div class="achievement-gallery" data-photo-count="3">
+                                    <button type="button" class="achievement-gallery-item" data-lightbox-achievement="lbs-2026-enterprise-showcase" data-lightbox-index="1" aria-label="Expand activity photo 1">
+                                        <img src="assets/images/achievements/lbs-2026-showcase-activity-1.jpg" alt="Enterprise Showcase winners holding their official certificates at Leeds Beckett University" loading="lazy">
+                                        <span class="achievement-gallery-overlay">
+                                            <span class="achievement-gallery-zoom-icon">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                                    <polyline points="9 21 3 21 3 15"></polyline>
+                                                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                                                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                                                </svg>
+                                            </span>
+                                        </span>
+                                    </button>
+
+                                    <button type="button" class="achievement-gallery-item" data-lightbox-achievement="lbs-2026-enterprise-showcase" data-lightbox-index="2" aria-label="Expand activity photo 2">
+                                        <img src="assets/images/achievements/lbs-2026-showcase-activity-2.jpg" alt="Winners celebrating with £500 prize cheques alongside Leeds Business School faculty and judges" loading="lazy">
+                                        <span class="achievement-gallery-overlay">
+                                            <span class="achievement-gallery-zoom-icon">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                                    <polyline points="9 21 3 21 3 15"></polyline>
+                                                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                                                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                                                </svg>
+                                            </span>
+                                        </span>
+                                    </button>
+
+                                    <button type="button" class="achievement-gallery-item" data-lightbox-achievement="lbs-2026-enterprise-showcase" data-lightbox-index="3" aria-label="Expand activity photo 3">
+                                        <img src="assets/images/achievements/lbs-2026-showcase-activity-3.jpg" alt="Muhammad Fiqri Febriansyah receiving the winner certificate and £500 enterprise award cheque" loading="lazy">
+                                        <span class="achievement-gallery-overlay">
+                                            <span class="achievement-gallery-zoom-icon">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                                    <polyline points="9 21 3 21 3 15"></polyline>
+                                                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                                                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                                                </svg>
+                                            </span>
+                                        </span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================
+             PANEL 5: SKILLS (15 ITEMS) & LANGUAGES (2 ITEMS)
+             ================================================== -->
+        <section class="panel" id="skills" aria-label="Skills and Languages">
             <div class="panel-inner">
                 <div class="section-head reveal-item">
                     <div class="section-head-row">
@@ -458,9 +574,9 @@
         </section>
 
         <!-- ==================================================
-             PANEL 5: PROJECTS (5 PROJECTS + 3 RELATED SKILLS EACH)
+             PANEL 6: PROJECTS (5 PROJECTS + 3 RELATED SKILLS EACH)
              ================================================== -->
-        <section class="panel" id="projects" aria-label="My Projects">
+        <section class="panel panel--tinted" id="projects" aria-label="My Projects">
             <div class="panel-inner">
                 <div class="section-head reveal-item">
                     <div class="section-head-row">
@@ -601,9 +717,9 @@
         </section>
 
         <!-- ==================================================
-             PANEL 6: CONTACT & FOOTER
+             PANEL 7: CONTACT & FOOTER
              ================================================== -->
-        <section class="panel panel--tinted" id="contact" aria-label="Contact">
+        <section class="panel" id="contact" aria-label="Contact">
             <div class="panel-inner">
                 <div class="contact-panel-box reveal-item">
                     <div class="contact-mobile-nav-wrap">
@@ -688,12 +804,13 @@
             <button type="button" class="panel-dot active" data-panel="hero" aria-label="Go to Home"></button>
             <button type="button" class="panel-dot" data-panel="about" aria-label="Go to About"></button>
             <button type="button" class="panel-dot" data-panel="experience" aria-label="Go to Experience"></button>
+            <button type="button" class="panel-dot" data-panel="achievements" aria-label="Go to Achievements"></button>
             <button type="button" class="panel-dot" data-panel="skills" aria-label="Go to Skills"></button>
             <button type="button" class="panel-dot" data-panel="projects" aria-label="Go to Projects"></button>
             <button type="button" class="panel-dot" data-panel="contact" aria-label="Go to Contact"></button>
         </div>
 
-        <span class="panel-counter" id="panelCounter">01 / 06</span>
+        <span class="panel-counter" id="panelCounter">01 / 07</span>
 
         <button type="button" class="indicator-arrow" id="mobileNextBtn" aria-label="Next Section">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -743,6 +860,41 @@
         </div>
     </div>
 
+    <!-- Achievements Full-Size Lightbox Modal -->
+    <div class="lightbox-backdrop" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+        <div class="lightbox-dialog">
+            <div class="lightbox-header">
+                <div class="lightbox-heading-meta">
+                    <span class="lightbox-eyebrow" id="lightboxEyebrow">Leeds Beckett University &bull; 2026</span>
+                    <h3 class="lightbox-title" id="lightboxTitle">Achievement Photo</h3>
+                </div>
+                <div class="lightbox-header-actions">
+                    <span class="lightbox-counter" id="lightboxCounter">01 / 04</span>
+                    <button type="button" class="modal-close" id="lightboxCloseBtn" aria-label="Close lightbox">&times;</button>
+                </div>
+            </div>
+
+            <div class="lightbox-stage">
+                <button type="button" class="lightbox-nav-btn lightbox-nav-btn--prev" id="lightboxPrevBtn" aria-label="Previous photo">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <img id="lightboxImage" src="" alt="Full-size achievement image">
+                <button type="button" class="lightbox-nav-btn lightbox-nav-btn--next" id="lightboxNextBtn" aria-label="Next photo">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="lightbox-footer">
+                <p class="lightbox-caption" id="lightboxCaption"></p>
+                <span class="lightbox-key-hint">&larr; / &rarr; to navigate &bull; Esc to close</span>
+            </div>
+        </div>
+    </div>
+
     <!-- Motion, Smooth Scroll & 3D Map Libraries (GSAP + ScrollTrigger, Lenis, Motion, MapLibre GL) -->
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
@@ -753,6 +905,7 @@
     <!-- Modular Scripts -->
     <script src="js/smooth-scroll.js"></script>
     <script src="js/leeds-skyline.js"></script>
+    <script src="js/achievements.js"></script>
     <script src="js/motion-effects.js"></script>
     <script src="js/animations.js"></script>
     <script src="js/horizontal-scroll.js"></script>

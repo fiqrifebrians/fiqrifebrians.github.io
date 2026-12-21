@@ -22,6 +22,15 @@ window.PortfolioApp.HorizontalScroll = (function () {
         return window.innerWidth <= MOBILE_BREAKPOINT;
     }
 
+    function isAnyModalOpen() {
+        const projectModal = document.getElementById('projectModal');
+        const lightboxModal = document.getElementById('lightboxModal');
+        return Boolean(
+            (projectModal && projectModal.classList.contains('is-open')) ||
+            (lightboxModal && lightboxModal.classList.contains('is-open'))
+        );
+    }
+
     function getPanelWidth() {
         return viewport ? viewport.clientWidth : window.innerWidth;
     }
@@ -80,8 +89,7 @@ window.PortfolioApp.HorizontalScroll = (function () {
     }
 
     function handleWheel(e) {
-        const modal = document.getElementById('projectModal');
-        if (modal && modal.classList.contains('is-open')) return;
+        if (isAnyModalOpen()) return;
 
         if (e.target.closest('.skyline-canvas-wrap')) return;
 
@@ -119,8 +127,7 @@ window.PortfolioApp.HorizontalScroll = (function () {
     }
 
     function handleKeydown(e) {
-        const modal = document.getElementById('projectModal');
-        if (modal && modal.classList.contains('is-open')) return;
+        if (isAnyModalOpen()) return;
 
         if (e.key === 'ArrowRight' || e.key === 'PageDown') {
             e.preventDefault();

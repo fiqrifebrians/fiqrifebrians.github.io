@@ -14,6 +14,15 @@
     .projects-grid {
         grid-template-columns: repeat(3, 1fr);
     }
+
+    .achievement-card {
+        grid-template-columns: 235px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .achievement-gallery[data-photo-count="4"] {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
 /* ============================================================
@@ -30,10 +39,6 @@
 
     .nav-toggle {
         display: inline-flex;
-    }
-
-    .nav-cta {
-        display: none;
     }
 
     /* 2. Compact, Proportional Mobile Dropdown Menu */
@@ -234,9 +239,63 @@
         min-height: 205px;
     }
 
+    .target-roles-section {
+        margin-top: 16px;
+        padding-top: 14px;
+    }
+
+    .target-roles-head {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        margin-bottom: 12px;
+    }
+
     .focus-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(3, 1fr);
         gap: 12px;
+    }
+
+    .focus-card {
+        padding: 18px 14px;
+        min-height: 68px;
+    }
+
+    .focus-card h3 {
+        font-size: 0.92rem;
+    }
+
+    /* Achievements Tablet & Mobile Layout */
+    .achievement-card {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .achievement-featured-col {
+        align-items: center;
+    }
+
+    .achievement-featured-trigger {
+        max-width: 280px;
+        min-height: 240px;
+    }
+
+    .achievement-featured-trigger.is-landscape {
+        max-width: 100%;
+    }
+
+    .achievement-gallery-hint {
+        display: none;
+    }
+
+    .achievement-gallery[data-photo-count="3"] {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .achievement-gallery[data-photo-count="4"] {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
     }
 
     /* 3. Compact 2-Column Experience (Career & Education) on Mobile */
@@ -435,5 +494,89 @@
     .modal-image-box {
         max-width: 150px;
         margin: 0 auto;
+    }
+
+    /* Target Roles Mobile Single-Column Stack */
+    .focus-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .focus-card {
+        padding: 16px 18px;
+        min-height: 58px;
+    }
+
+    /* Achievements Mobile Adaptive Gallery (Zero Empty Cells) */
+    .achievement-card {
+        padding: 15px;
+        gap: 14px;
+    }
+
+    .achievement-featured-trigger {
+        max-width: 230px;
+        min-height: 210px;
+        padding: 10px;
+    }
+
+    .achievement-title {
+        font-size: 1.5rem;
+    }
+
+    .achievement-desc {
+        font-size: 0.84rem;
+    }
+
+    /* 3-photo mobile bento: 1st full-width feature + 2 balanced below */
+    .achievement-gallery[data-photo-count="3"] {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .achievement-gallery[data-photo-count="3"] .achievement-gallery-item:first-child {
+        grid-column: 1 / -1;
+        aspect-ratio: 16 / 10;
+    }
+
+    /* 5-photo mobile bento: 1st full-width feature + 4 balanced below */
+    .achievement-gallery[data-photo-count="5"] {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .achievement-gallery[data-photo-count="5"] .achievement-gallery-item:nth-child(1) {
+        grid-column: 1 / -1;
+        aspect-ratio: 16 / 10;
+    }
+
+    .achievement-gallery[data-photo-count="5"] .achievement-gallery-item:nth-child(n+2) {
+        grid-column: span 1;
+        aspect-ratio: 3 / 2;
+    }
+
+    /* Lightbox Mobile Polish */
+    .lightbox-backdrop {
+        padding: 12px;
+    }
+
+    .lightbox-header,
+    .lightbox-footer {
+        padding: 11px 14px;
+    }
+
+    .lightbox-stage {
+        padding: 14px 44px;
+    }
+
+    .lightbox-nav-btn {
+        width: 34px;
+        height: 34px;
+    }
+
+    .lightbox-nav-btn--prev { left: 6px; }
+    .lightbox-nav-btn--next { right: 6px; }
+
+    .lightbox-key-hint {
+        display: none;
     }
 }

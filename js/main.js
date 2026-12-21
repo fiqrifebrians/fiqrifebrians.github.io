@@ -3,6 +3,9 @@
    ============================================================ */
 
 document.addEventListener('DOMContentLoaded', () => {
+    if (window.PortfolioApp.Achievements) {
+        window.PortfolioApp.Achievements.init();
+    }
     if (window.PortfolioApp.SmoothScroll) {
         window.PortfolioApp.SmoothScroll.init();
     }

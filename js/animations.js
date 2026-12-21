@@ -94,12 +94,19 @@ window.PortfolioApp.Animations = (function () {
         }
         if (id === 'about') {
             return Array.from(
-                panelEl.querySelectorAll('.section-eyebrow, .about-narrative-card, .skyline-card, .focus-card')
+                panelEl.querySelectorAll('.section-eyebrow, .about-narrative-card, .skyline-card, .target-roles-head, .focus-card')
             );
         }
         if (id === 'experience') {
             return Array.from(
                 panelEl.querySelectorAll('.section-eyebrow, .column-label, .timeline-card')
+            );
+        }
+        if (id === 'achievements') {
+            return Array.from(
+                panelEl.querySelectorAll(
+                    '.section-eyebrow, .achievement-featured-trigger, .achievement-meta, .achievement-title, .achievement-desc, .achievement-gallery-header, .achievement-gallery-item'
+                )
             );
         }
         if (id === 'skills') {
@@ -133,7 +140,7 @@ window.PortfolioApp.Animations = (function () {
             defaults: { ease: 'power3.out' }
         });
 
-        const isShowcasePanel = ['experience', 'skills', 'projects'].includes(panelEl.id);
+        const isShowcasePanel = ['experience', 'achievements', 'skills', 'projects'].includes(panelEl.id);
         const itemDuration = isShowcasePanel ? 0.9 : 0.72;
         const itemStagger = isShowcasePanel ? 0.095 : 0.075;
 

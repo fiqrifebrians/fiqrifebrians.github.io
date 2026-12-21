@@ -107,6 +107,21 @@ window.PortfolioApp.MotionEffects = (function () {
                 runAnim(img, { transform: 'scale(1)' }, { duration: 0.3, easing: [0.22, 1, 0.36, 1] });
             });
         });
+
+        document.querySelectorAll('.achievement-gallery-item').forEach((item) => {
+            const img = item.querySelector('img');
+            if (!img) return;
+
+            item.addEventListener('pointerenter', () => {
+                if (item.dataset.entering === 'true') return;
+                runAnim(img, { transform: ['scale(1)', 'scale(1.045)'] }, { duration: 0.28, easing: [0.22, 1, 0.36, 1] });
+            });
+
+            item.addEventListener('pointerleave', () => {
+                if (item.dataset.entering === 'true') return;
+                runAnim(img, { transform: 'scale(1)' }, { duration: 0.28, easing: [0.22, 1, 0.36, 1] });
+            });
+        });
     }
 
     function animateModalOpen(dialogEl) {
@@ -142,7 +157,7 @@ window.PortfolioApp.MotionEffects = (function () {
         // Signal to CSS that Motion owns hover transforms (prevents CSS/WAAPI collisions)
         document.body.classList.add('has-motion');
 
-        bindHoverLift('.btn, .filter-btn, .nav-cta, .back-to-start-btn', {
+        bindHoverLift('.btn, .filter-btn, .back-to-start-btn', {
             y: -2,
             scale: 1.02,
             pressScale: 0.97,
@@ -183,6 +198,13 @@ window.PortfolioApp.MotionEffects = (function () {
             scale: 1.02,
             pressScale: 0.99,
             duration: 0.28
+        });
+
+        bindHoverLift('.achievement-featured-trigger, .achievement-gallery-item', {
+            y: -3,
+            scale: 1.012,
+            pressScale: 0.985,
+            duration: 0.22
         });
 
         bindThumbHover();
